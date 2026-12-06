@@ -3,7 +3,7 @@
 **Candidate Name:** Ananya Chaurasia  
 **Institution & Roll Identifier:** VIT Bhopal University | 23BAI11178  
 **GitHub Repository Link:** https://github.com/Ananyachaurasia/yubi-challenge-4  
-**Target Commit Hash:** [INSERT INITIAL SOLUTION COMMIT SHA]
+**Target Commit Hash:** 90b27d3f26d23be984d12bf0c9e074e
 
 ## 1. Problem Definition
 
