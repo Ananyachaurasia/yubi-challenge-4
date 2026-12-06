@@ -1,0 +1,6 @@
+# Runtime has ZERO third-party dependencies (Python standard library only).
+# Test-only dependencies, fully pinned including transitive ones:
+pytest==8.3.3
+iniconfig==2.3.1
+packaging==26.3
+pluggy==1.7.0
